@@ -1,11 +1,13 @@
 # Permissions
 
-<h3><details></h3>
+<h3>
+  <details>
+    <summary>
+      hello
+    </summary>
 
-<summary>
-hello
+    Content of the dropdown goes here.
 
+  </details>
+</h3>
 
-</summary>
-
-</details>
