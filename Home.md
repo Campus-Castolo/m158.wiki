@@ -1,4 +1,4 @@
-Welcome to the M158 wiki!😀
+# Welcome to the M158 wiki!😀
 
-[Theory](https://github.com/Campus-Castolo/m158/wiki/Theory)<br>
+## [Theory](https://github.com/Campus-Castolo/m158/wiki/Theory)<br>
 Everything Theory Related
