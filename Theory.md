@@ -14,10 +14,15 @@ To fully understand Linux/Unix Permissions, it's advisable to break the permissi
    - **Group (g):** Represents the group associated with the file or directory.
    - **Others (o):** Includes all users who are neither the owner nor in the group.
 
-|      | Owner | Group | Others |
-|------|-------|-------|--------|
-| 1st. | RWX   | RX    | RX     |
-| 2nd. | ---   | ---   | ---    |
+|      | Owner | Group  | Others |
+|------|-------|--------|--------|
+| 1st. | RWX   | R-X    | R-X    |
+| 2nd. | ---   | ---    | ---    |
+
+This is a representation of the permissions of a file or directory in linux/unix.<br>
+The first example would mean that the owner has full access; read, write and execute; Groups have only read and execute; Other Users only have read and execute
+
+The second example would mean that only the root user has access.
 
 ### 3. Representing Permissions:
    - Permissions are represented as a 10-character string, with the first character denoting the file type.
