@@ -1,13 +1,5 @@
 # Weekly Journal
 
----
-
-### Summary
-### Goals
-### Progress (Evidence of progress):
-
-</details>
-
 <details> 
 <summary><h2>Week 1: First Lesson & Grouping</summary>
 
@@ -65,3 +57,8 @@ I've also configured the GitHub Repository in a way in which my teammate can edi
 
 <details> 
 <summary><h2>Week [Insert Week Nr.]: [Subject Name or leave blank]</summary>
+### Summary
+### Goals
+### Progress (Evidence of progress):
+
+</details>
