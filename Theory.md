@@ -117,47 +117,48 @@ In essence, these special permissions provide additional control and security me
 
 <details> 
 <summary> <h2>Windows Permissions</summary>
+To fully understand how permissions under Windows work it's best to boil them down to 10 different topics:
 
-### Types of Permissions:
+### 1. Types of Permissions:
   - Read
   - Write
   - Execute
   - Delete
   - Full Control
 
-### Permission Inheritance:
+### 2. Permission Inheritance:
   - Inherited from parent to child objects
   - Can be overridden at the child object level
 
-### Ownership:
+### 3. Ownership:
   - Each file/folder has an owner
   - Owner can change permissions and assign ownership
 
-### Security Principals:
+### 4. Security Principals:
   - Users, groups, or computer accounts
   - Groups simplify permission management
 
-### Access Control Lists (ACLs):
+### 5. Access Control Lists (ACLs):
   - Lists of permissions attached to objects
   - Specify who can access and what actions are allowed
 
-### Effective Permissions:
+### 6. Effective Permissions:
   - Determined by combining permissions from various sources
   - Include explicit permissions, inherited permissions, and group memberships
 
-### Permission Denial and Allowance:
+### 7. Permission Denial and Allowance:
   - Deny permissions take precedence
   - Explicit allow permissions grant specific rights
 
-### Auditing:
+### 8. Auditing:
   - Features to track and log file/folder access events
   - Aid in monitoring and investigating security incidents
 
-### Shared Resources:
+### 9. Shared Resources:
   - Share permissions and NTFS permissions work together
   - Additional permissions for network access
 
-### Command-Line Tools:
+### 10. Command-Line Tools:
   - `icacls` and `takeown` for command-line management
 
 </details>
