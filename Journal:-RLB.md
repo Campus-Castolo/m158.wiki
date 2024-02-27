@@ -1,6 +1,15 @@
 # Weekly Journal
 
 <details> 
+<summary><h2>Week [Insert Week Nr.]: [Subject Name or leave blank]</summary>
+
+### Summary
+### Goals
+### Progress (Evidence of progress):
+
+</details>
+
+<details> 
 <summary><h2>Week 1: First Lesson & Grouping</summary>
 
 ### Summary: 
@@ -22,7 +31,7 @@ After that we formed groups for our project FMF and I decided to make a group to
 
 - [X] document theory according to Modulbaukasten
 
-### Progress (Evidence of progress)
+### Progress (Evidence of progress):
 
 Completion of assigned task, look picture above
 
