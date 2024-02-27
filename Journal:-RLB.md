@@ -8,8 +8,18 @@ Today We had our first day of m158, it began with a short introduction round whe
 
 After the short introduction we looked over the scope of the module.
 
-After that we made groups, for our project FMF and I decided to make a group together
+Then We got assigned a Task "Name everything concerning software" We had to draw a mindmap for that
+
+<img width="694" alt="image" src="https://github.com/Campus-Castolo/m158/assets/125958687/5b91f015-42c0-4eef-85fd-a3482fbdddc8">
+
+
+After that we formed groups for our project FMF and I decided to make a group together
 ### Goals:
+
+- [] achieved completion of given task
+
+- [] formed groups
+
 ### Progress (Evidence of progress)
 
 </details>
