@@ -81,6 +81,7 @@ The `chmod` command is a command to change permission levels to a file or direct
 - **`chmod +x script.sh`**
   - This command adds execute (`x`) permission for everyone (user, group, and others) to the script file `script.sh`. The `+` is used to add the specified permission to all three levels simultaneously.
 
+---
 
 ### 6. Viewing Permissions:
    - The `ls -l` command provides detailed information, including permissions.
@@ -90,7 +91,7 @@ $ ls -l example.txt
 -rw-r--r-- 1 user1 group1 1024 Feb 27 12:34 example.txt
 ```
 
-Certainly! Let's break down the explanation in a more detailed and human-readable manner:
+---
 
 ### 7. Special Permissions:
 
