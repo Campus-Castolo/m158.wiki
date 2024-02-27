@@ -60,6 +60,6 @@ I've also configured the GitHub Repository in a way in which my teammate can edi
 
 ### Progress (Evidence of progress):
 
-- [Theory: Permissions]
+- [Theory: Permissions](https://github.com/Campus-Castolo/m158/wiki/Theory#permissions)
 
 </details>
