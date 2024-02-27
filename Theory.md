@@ -67,6 +67,8 @@ This will allow the `Owner` of the file full access to `file.txt`. Let's say tha
 chmod 755 file.txt
 ```
 
+---
+
 ### 5. Changing Permissions:
    - The `chmod` command is used to modify permissions.
    - Examples: `chmod u+r file.txt`, `chmod go-w file.txt`, `chmod +x script.sh`.
