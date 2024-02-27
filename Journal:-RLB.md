@@ -16,9 +16,9 @@ Then We got assigned a Task "Name everything concerning software" We had to draw
 After that we formed groups for our project FMF and I decided to make a group together
 ### Goals:
 
-- [] achieved completion of given task
+- [ ] achieved completion of given task
 
-- [] formed groups
+- [ ] formed groups
 
 ### Progress (Evidence of progress)
 
