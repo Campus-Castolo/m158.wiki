@@ -26,7 +26,7 @@ After that we formed groups for our project FMF and I decided to make a group to
 
 Completion of assigned task, look picture above
 
-- [Theory Modulbaukasten](https://github.com/Campus-Castolo/m158/tree/main/theory)
+- [Theory Modulbaukasten](https://github.com/Campus-Castolo/m158/blob/main/theory/readme.md)
 
 
 
