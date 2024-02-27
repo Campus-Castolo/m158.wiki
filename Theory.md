@@ -32,6 +32,26 @@ The second example would mean that only the root user has access.
    - Permissions are represented as a 10-character string, with the first character denoting the file type.
    - Three sets of three characters represent permissions for the owner, group, and others.
 
+| File Type | Owner | Group | Others |
+|-----------|-------|-------|--------|
+| `-`       | `rwx` | `r-x` | `r--`  |
+| `d`       | `rwx` | `r-x` | `r--`  |
+
+In the first example:
+- The file type is represented by `-`, indicating a regular file.
+- The owner has read (`r`), write (`w`), and execute (`x`) permissions.
+- The group has read (`r`) and execute (`x`) permissions.
+- Others have only read (`r`) permission.
+
+In the second example:
+- The file type is represented by `d`, indicating a directory.
+- The owner has read (`r`), write (`w`), and execute (`x`) permissions.
+- The group has read (`r`) and execute (`x`) permissions.
+- Others have only read (`r`) permission.
+
+
+---
+
 ### 4. Numeric Representation:
    - Read (r) is 4, Write (w) is 2, and Execute (x) is 1.
    - The sum of these values gives the numeric representation of permissions.
