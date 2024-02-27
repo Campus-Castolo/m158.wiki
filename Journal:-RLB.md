@@ -16,10 +16,18 @@ Then We got assigned a Task "Name everything concerning software" We had to draw
 After that we formed groups for our project FMF and I decided to make a group together
 ### Goals:
 
-- [ ] achieved completion of given task
+- [X] achieved completion of given task
 
-- [ ] formed groups
+- [X] formed groups
+
+- [X] document theory according to Modulbaukasten
 
 ### Progress (Evidence of progress)
+
+Completion of assigned task, look picture above
+
+- [Theory Modulbaukasten]()
+
+
 
 </details>
