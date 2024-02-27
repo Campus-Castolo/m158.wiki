@@ -1,8 +1,8 @@
 # Permissions
 
-<h3><details></h3>
+<h3><details>
   <summary>Click to expand dropdown</summary>
   
   Dropdown content goes here.
 
-</details>
+</details></h3>
