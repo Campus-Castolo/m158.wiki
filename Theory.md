@@ -1,7 +1,7 @@
 # Permissions
 
 <details> 
-<summary> <h2>Linux/Unix Permissions<h2> </summary>
+<summary> <h2>Linux/Unix Permissions</summary>
 To fully understand Linux/Unix Permissions, it's advisable to break the permissions down into seven points:
 
 ### 1. Permission Types:
@@ -116,7 +116,7 @@ In essence, these special permissions provide additional control and security me
 ---
 
 <details> 
-<summary> <h2>Windows Permissions<h2> </summary>
+<summary> <h2>Windows Permissions</summary>
 
 ### Types of Permissions:
   - Read
