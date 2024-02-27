@@ -90,10 +90,24 @@ $ ls -l example.txt
 -rw-r--r-- 1 user1 group1 1024 Feb 27 12:34 example.txt
 ```
 
+Certainly! Let's break down the explanation in a more detailed and human-readable manner:
+
 ### 7. Special Permissions:
-   - Set User ID (SUID), Set Group ID (SGID), and Sticky Bit are special permissions.
-   - SUID allows a user to execute a program with the owner's permissions.
-   - SGID allows a user to execute a program with the group's permissions.
-   - Sticky Bit on directories ensures only the owner can delete or rename their files.
+
+Special permissions in Unix/Linux, namely Set User ID (SUID), Set Group ID (SGID), and Sticky Bit, serve specific purposes:
+
+- **Set User ID (SUID):**
+  - Think of SUID as a special permission that lets a user execute a program with the same privileges as the owner of that program.
+  - For example, if a user runs a program with SUID set, the program executes with the permissions of the file's owner, regardless of who runs it. This can be useful for situations where elevated privileges are required for specific tasks.
+
+- **Set Group ID (SGID):**
+  - SGID is another special permission, but it applies to groups. With SGID set on a program, a user can execute the program with the group's permissions.
+  - Similar to SUID, SGID allows users to temporarily gain group permissions when running specific programs. It is often used in scenarios where multiple users need to work collaboratively on files within a shared group.
+
+- **Sticky Bit on Directories:**
+  - The Sticky Bit is a special permission applied to directories. Its primary purpose is to ensure that only the owner of a file within that directory can delete or rename their own files.
+  - In shared directories, where multiple users may have write access, the Sticky Bit prevents users from accidentally or maliciously removing or renaming each other's files. It promotes a level of control and privacy within shared spaces.
+
+In essence, these special permissions provide additional control and security measures in Unix/Linux systems, allowing users to execute programs with specific privileges or ensuring privacy and ownership in shared directory environments.
 
 </details>
