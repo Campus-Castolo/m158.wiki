@@ -1,7 +1,7 @@
 # Permissions
 
 <details> 
-  <summary> ## Linux/Unix Permissions </summary>
+  <summary> <h2>Linux/Unix Permissions<h2> </summary>
 
 
 
