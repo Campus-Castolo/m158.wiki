@@ -1,8 +1,5 @@
 # Weekly Journal
 
-<details> 
-<summary><h2>Week [Insert Week Nr.]: [Subject Name or leave blank]</summary>
-
 ---
 
 ### Summary
@@ -63,3 +60,8 @@ I've also configured the GitHub Repository in a way in which my teammate can edi
 - [Theory: Permissions](https://github.com/Campus-Castolo/m158/wiki/Theory#permissions)
 
 </details>
+
+---
+
+<details> 
+<summary><h2>Week [Insert Week Nr.]: [Subject Name or leave blank]</summary>
