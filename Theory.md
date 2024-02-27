@@ -70,11 +70,25 @@ chmod 755 file.txt
 ---
 
 ### 5. Changing Permissions:
-   - The `chmod` command is used to modify permissions.
-   - Examples: `chmod u+r file.txt`, `chmod go-w file.txt`, `chmod +x script.sh`.
+The `chmod` command is a command to change permission levels to a file or directory for the different Groups (Owner, Group, Others)
+
+- **`chmod u+r file.txt`**
+  - This command adds read (`r`) permission for the owner (user) of the file `file.txt`. The `u` specifically refers to the user or owner.
+
+- **`chmod go-w file.txt`**
+  - This command removes write (`w`) permission for both the group (g) and others (o) from the file `file.txt`. Here, `g` represents the group, and `o` represents others (everyone else who is not the owner or in the group).
+
+- **`chmod +x script.sh`**
+  - This command adds execute (`x`) permission for everyone (user, group, and others) to the script file `script.sh`. The `+` is used to add the specified permission to all three levels simultaneously.
+
 
 ### 6. Viewing Permissions:
    - The `ls -l` command provides detailed information, including permissions.
+
+```bash
+$ ls -l example.txt
+-rw-r--r-- 1 user1 group1 1024 Feb 27 12:34 example.txt
+```
 
 ### 7. Special Permissions:
    - Set User ID (SUID), Set Group ID (SGID), and Sticky Bit are special permissions.
