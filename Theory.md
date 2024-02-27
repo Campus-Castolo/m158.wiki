@@ -1,6 +1,8 @@
 # Permissions
 
 <details> 
-    <summary><h2>Linux/Unix Permissions</h2></summary>
+  <summary>Linux/Unix Permissions</summary>
+
+  <!-- Content inside the dropdown goes here -->
 
 </details>
