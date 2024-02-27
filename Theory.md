@@ -120,45 +120,63 @@ In essence, these special permissions provide additional control and security me
 To fully understand how permissions under Windows work it's best to boil them down to 10 different topics:
 
 ### 1. Types of Permissions:
-  - Read
-  - Write
-  - Execute
-  - Delete
-  - Full Control
+
+| Permission      | Description                           |
+| --------------- | ------------------------------------- |
+| Read            | Allows users to view the file content. |
+| Write           | Permits users to modify file contents. |
+| Execute         | Grants the ability to run executable files or scripts. |
+| Delete          | Allows users to remove a file or folder. |
+| Full Control    | Provides all the above permissions, including the ability to change permissions. |
 
 ### 2. Permission Inheritance:
-  - Inherited from parent to child objects
-  - Can be overridden at the child object level
+
+Permissions are inherited from parent to child objects in a hierarchical structure. This means that if a folder has specific permissions, the files and subfolders within it inherit those permissions. However, these inherited permissions can be overridden at the child object level to provide more granular control.
 
 ### 3. Ownership:
-  - Each file/folder has an owner
-  - Owner can change permissions and assign ownership
+
+Each file or folder in Windows has an owner. The owner is typically the user who created the file or folder, and they have the right to change permissions and assign ownership to others.
 
 ### 4. Security Principals:
-  - Users, groups, or computer accounts
-  - Groups simplify permission management
+
+Security principals are entities to which permissions are assigned. They can be users, groups, or computer accounts. Using groups can simplify permission management by allowing multiple users to be assigned the same set of permissions.
 
 ### 5. Access Control Lists (ACLs):
-  - Lists of permissions attached to objects
-  - Specify who can access and what actions are allowed
+
+Access Control Lists (ACLs) are lists of permissions attached to objects like files or folders. ACLs specify who can access the object and what actions are allowed. Each entry in an ACL is an Access Control Entry (ACE) that contains a security principal and its associated permissions.
 
 ### 6. Effective Permissions:
-  - Determined by combining permissions from various sources
-  - Include explicit permissions, inherited permissions, and group memberships
+
+Effective permissions for a user are determined by combining permissions from various sources. This includes explicit permissions, inherited permissions, and group memberships. The final set of effective permissions reflects the user's overall access rights.
 
 ### 7. Permission Denial and Allowance:
-  - Deny permissions take precedence
-  - Explicit allow permissions grant specific rights
+
+In Windows permissions, deny permissions take precedence over allow permissions. If a user is explicitly denied a permission, it overrides any allow permissions. Conversely, explicit allow permissions grant specific rights to a user or group.
 
 ### 8. Auditing:
-  - Features to track and log file/folder access events
-  - Aid in monitoring and investigating security incidents
+
+Windows provides auditing features that enable administrators to track and log file/folder access events. Auditing helps in monitoring and investigating security incidents by providing a detailed record of who accessed what and when.
 
 ### 9. Shared Resources:
-  - Share permissions and NTFS permissions work together
-  - Additional permissions for network access
+
+When sharing resources over a network, share permissions and NTFS permissions work together. Share permissions control access over the network, while NTFS permissions control access locally. Additional permissions may be set for network access, ensuring a comprehensive security strategy.
 
 ### 10. Command-Line Tools:
-  - `icacls` and `takeown` for command-line management
+
+Windows provides command-line tools for managing permissions. Two commonly used tools are:
+
+- `icacls`: Used to display or modify Access Control Lists (ACLs) for files and folders.
+  
+  ```bash
+  icacls "C:\Example\File.txt" /grant Users:(RX)
+  ```
+
+- `takeown`: Used to take ownership of files or folders.
+
+  ```bash
+  takeown /F "C:\Example\Folder" /R /A
+  ```
+
+These command-line tools provide administrators with powerful options for managing permissions and ownership directly from the command prompt.
 
 </details>
