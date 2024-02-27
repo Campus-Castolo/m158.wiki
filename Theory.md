@@ -1,7 +1,7 @@
 # Permissions
 
-<h3><details>
+<h3><details></h3>
 
-normal
 
-</details></h3>
+
+</details>
