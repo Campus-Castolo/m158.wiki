@@ -61,7 +61,11 @@ To best understand numeric representation, I'll use an example:
 ```bash
 chmod 700 file.txt
 ```
+This will allow the `Owner` of the file full access to `file.txt`. Let's say that you want to set the group and other users permission to read and execute. You have to `add` the `numeric values` of `read` and `execute` together, then you get `5`. Since 4+1 = 5. The you use the chmod command to change the permissions:
 
+```bash
+chmod 755 file.txt
+```
 
 ### 5. Changing Permissions:
    - The `chmod` command is used to modify permissions.
