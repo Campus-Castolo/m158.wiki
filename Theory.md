@@ -9,6 +9,8 @@ To fully understand Linux/Unix Permissions, it's advisable to break the permissi
    - **Write (w):** Permits modifying the content of a file or creating/deleting files in a directory.
    - **Execute (x):** Authorizes executing a file as a program or accessing/traversing a directory.
 
+---
+
 ### 2. Permission Levels:
    - **Owner (u):** Refers to the user who owns the file or directory.
    - **Group (g):** Represents the group associated with the file or directory.
@@ -23,6 +25,8 @@ This is a representation of the permissions of a file or directory in linux/unix
 The first example would mean that the owner has full access; read, write and execute; Groups have only read and execute; Other Users only have read and execute
 
 The second example would mean that only the root user has access.
+
+---
 
 ### 3. Representing Permissions:
    - Permissions are represented as a 10-character string, with the first character denoting the file type.
