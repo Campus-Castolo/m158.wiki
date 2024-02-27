@@ -3,6 +3,8 @@
 <details> 
 <summary><h2>Week [Insert Week Nr.]: [Subject Name or leave blank]</summary>
 
+---
+
 ### Summary
 ### Goals
 ### Progress (Evidence of progress):
@@ -38,5 +40,26 @@ Completion of assigned task, look picture above
 - [Theory Modulbaukasten](https://github.com/Campus-Castolo/m158/blob/main/theory/readme.md)
 
 
+
+</details>
+
+---
+
+<details> 
+<summary><h2>Week 2: Permission</summary>
+
+### Summary
+Today I've documented the different permissions (Linux and Windows)
+
+I've also configured the GitHub Repository in a way in which my teammate can edit everything without having destructive actions.
+### Goals
+
+- [X] Setup GitHub
+
+- [X] Document Permissions
+
+### Progress (Evidence of progress):
+
+- [Theory: Permissions]
 
 </details>
