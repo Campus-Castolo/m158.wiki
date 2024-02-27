@@ -56,6 +56,13 @@ In the second example:
    - Read (r) is 4, Write (w) is 2, and Execute (x) is 1.
    - The sum of these values gives the numeric representation of permissions.
 
+To best understand numeric representation, I'll use an example:
+
+```bash
+chmod 700 file.txt
+```
+
+
 ### 5. Changing Permissions:
    - The `chmod` command is used to modify permissions.
    - Examples: `chmod u+r file.txt`, `chmod go-w file.txt`, `chmod +x script.sh`.
