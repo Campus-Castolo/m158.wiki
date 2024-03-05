@@ -188,7 +188,7 @@ These command-line tools provide administrators with powerful options for managi
 <details> 
 <summary> <h2>Windows UNC</summary>
 
-# What is a UNC
+### What is a UNC
 UNC (Universal Naming Convention) used for pointing at a network resource be it files or a directory. Its standardized writing is the following:
 
           \\Servername\Share\Path
@@ -197,8 +197,28 @@ or
 
           \\IP-Address\Share\Path
 
+### Managing Access under Windows
+Access can be managed over AD DS given the infrastructure is capable to do so, if not you can just edit the share permissions of the drive and edit them from there manually.
+
+[### Repetition Windows]()
+
 </details>
 
 <details> 
 <summary> <h2>Linux UNC</summary>
+
+### What is a UNC
+UNC (Universal Naming Convention) used for pointing at a network resource be it files or a directory. Its standardized writing is the following:
+
+          //Servername/Share/Path
+
+or
+
+          //IP-Address/Share/Path
+
+### Managing Access under linux
+Access can be managed either by utilizing command like `chown` and `chmod` or they can be managed of AD DS; albeit unorthodox for linux system to use Windows User Management Tools it is possible to do so with samba.
+
+[### Repetition] (inux]()
+
 </details>
