@@ -204,6 +204,8 @@ Access can be managed over AD DS given the infrastructure is capable to do so, i
 
 </details>
 
+---
+
 <details> 
 <summary> <h2>Linux UNC</summary>
 
@@ -220,5 +222,46 @@ or
 Access can be managed either by utilizing command like `chown` and `chmod` or they can be managed of AD DS; albeit unorthodox for linux system to use Windows User Management Tools it is possible to do so with samba.
 
 [### Repetition] (inux]()
+
+</details>
+
+---
+
+<details> 
+<summary> <h2>File Path Windows</summary>
+
+Windows uses `drive letters` and `backslashes` to form a path to a file; see example;
+
+        C:\ShortPath\File.txt
+
+
+In this example:
+
+- `C:` represents the drive letter.
+- `\ShortPath\` is a concise directory structure.
+- `File.txt` is the name of the file.
+
+Keeping file paths short and simple can make them more manageable and less prone to errors. Avoid using excessively long names for folders or files, and try to organize your file structure in a way that reflects clarity and simplicity.
+
+</details>
+
+---
+
+<details> 
+<summary> <h2>File Path Linux</summary>
+
+Linux has a slightly different writing style with removing the drive letter and using `/` instead of `\` to form a path to a file; see example;
+
+```
+/home/user/shortpath/file.txt
+```
+
+In this example:
+
+- `/home/user/` represents the home directory of a user.
+- `shortpath/` is a concise directory structure.
+- `file.txt` is the name of the file.
+
+Similarly to Windows, the key is to avoid overly long directory or file names and to structure your file system in a way that is intuitive and easy to navigate. Short and meaningful names can enhance readability and reduce the likelihood of errors when working with file paths in a Linux environment.
 
 </details>
