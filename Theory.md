@@ -180,3 +180,25 @@ Windows provides command-line tools for managing permissions. Two commonly used 
 These command-line tools provide administrators with powerful options for managing permissions and ownership directly from the command prompt.
 
 </details>
+
+---
+
+# Resource Locators
+
+<details> 
+<summary> <h2>Windows UNC</summary>
+
+# What is a UNC
+UNC (Universal Naming Convention) used for pointing at a network resource be it files or a directory. Its standardized writing is the following:
+
+          \\Servername\Share\Path
+
+or
+
+          \\IP-Address\Share\Path
+
+</details>
+
+<details> 
+<summary> <h2>Linux UNC</summary>
+</details>
