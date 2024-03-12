@@ -6,5 +6,9 @@ Everything Theory Related
 ## [Journal: RLB](https://github.com/Campus-Castolo/m158/wiki/Journal:-RLB)
 Weekly Journal RLB
 
+## [Journal: FMF](https://github.com/Campus-Castolo/m158/wiki/Journal:-FMF)
+Weekly Journal FMF
+
+
 ## [Theosaurus](https://github.com/Campus-Castolo/m158/wiki/Theosaurus)
 Important terminology
