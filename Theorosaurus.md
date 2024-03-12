@@ -1,35 +1,33 @@
-# Glossar
-
-| Wort                          | Bedeutungserklärungen                                        |
-| ----------------------------- | ------------------------------------------------------------ |
-| Migration                     | Umstellungsprozesse in Datenverarbeitungssystemen            |
-| Reengineering                 | Etwas bestehendes neu implementieren (Ähnlich wie Rebuild)   |
-| Reverse Engineering           | Das Ableiten oder Nachdokumentieren von Informationen über ein System |
-| Rebuild                       | Etwas bestehendes neu bauen (Ähnlich wie Reengineering)      |
-| Rehosting / Lift & Shift      | Migration der Kopie einer Anwendung (Oft in die Cloud)       |
-| Retire                        | Ersetzen einer bestehenden Anwendung durch eine Cloud-native Applikation |
-| Repurchase                    | Wechsel zu einem anderen Produkt, z. B. SaaS                 |
-| Retain Software               | Kritische Anwendungen behalten und Migration auf später schieben |
-| SaaS                          | Software-as-a-Service                                        |
-| DEV (development environment) | Entwicklungsumgebung                                         |
-| STAGE (staging environment)   | Testumgebung                                                 |
-| LIVE (live environment)       | Im Deutsch auch oft "scharfe" oder Produktion-Umgebung oder  genannt |
-| Integration environment       | Eine Umgebung, in der verschiedene Komponenten oder Module eines Systems integriert und getestet werden, um sicherzustellen, dass sie ordnungsgemäß zusammenarbeiten. |
-| QA (Quality Assurance)        | Eine Umgebung, die speziell für umfassende Qualitätsprüfungen und Tests vor der Bereitstellung in der Produktionsumgebung vorgesehen ist. |
-| Pre-Production                | Eine Umgebung, die der Produktionsumgebung ähnelt, aber für letzte Tests, Genehmigungen und möglicherweise auch für Schulungen oder Demonstrationszwecke vor der eigentlichen Bereitstellung verwendet wird. |
-| UAT (User Acceptance Testing) | Eine Umgebung, in der Endbenutzer die Software testen und Feedback geben, um sicherzustellen, dass sie ihren Anforderungen und Erwartungen entspricht, bevor sie in Produktion geht. |
-| Sandbox                       | Eine isolierte Umgebung, die zum Experimentieren, Testen neuer Funktionen oder zum Entwickeln von Prototypen verwendet wird, ohne die Produktionsumgebung zu beeinträchtigen. |
-| Refactoring                   | Neuaufbau einer Anwendung                                    |
-| Platform change               | Migration in eine neue Umgebung                              |
-| DevOps                        | DevOps ist eine Kombination aus „Development" und „Operations", steht allerdings für eine ganze Reihe von Ideen und Praktiken, die über diese beiden Begriffe, egal ob einzeln oder zusammen, weit hinausgehen. |
-| Legacy App / System           | Abzulösende Anwendung / System                               |
-| Interface                     | Schnittstelle                                                |
-| Live-Migration                | Umzug einer virtuellen Maschine (VM) im laufenden Betrieb    |
-| Database First                | Hierbei wird als erstes das Datenbanksystem auf ein modernes System migriert |
-| Database Last                 | Hierbei wird als letztes das Datenbanksystem auf ein modernes System migriert |
-| Native App                    | Eine Anwendung, welche für eine bestimmte Geräteplattform geschrieben wurde |
-| Web App                       | Eine Anwendung welche im Browser ausg                        |
-| Risikoanalyse                 | Bewertung potenzieller Risiken und Herausforderungen während der Migration. |
-| Kompatibilitätstests          | Überprüfung, ob die migrierte Software mit den neuen Umgebungen kompatibel ist. |
-| Rollback-Plan                 | Plan zur Wiederherstellung des alten Systems im Falle von Problemen während der Migration. |
-| Compliance                    | Einhaltung von gesetzlichen Vorschriften während der Migration. |
+| Word                          | Meanings and Explanations                                      |
+| ----------------------------- | ------------------------------------------------------------     |
+| Migration                     | Transition processes in data processing systems                |
+| Reengineering                 | Reimplementing something existing (similar to Rebuild)         |
+| Reverse Engineering           | Deriving or documenting information about a system              |
+| Rebuild                       | Building something existing anew (similar to Reengineering)    |
+| Rehosting / Lift & Shift      | Migrating a copy of an application (often to the cloud)        |
+| Retire                        | Replacing an existing application with a cloud-native one     |
+| Repurchase                    | Switching to a different product, e.g., SaaS                    |
+| Retain Software               | Keeping critical applications and postponing migration         |
+| SaaS                          | Software-as-a-Service                                          |
+| DEV (development environment) | Development environment                                         |
+| STAGE (staging environment)   | Testing environment                                             |
+| LIVE (live environment)       | Also referred to as "scharfe" or production environment in German |
+| Integration environment       | An environment where different components or modules of a system are integrated and tested to ensure they work together properly |
+| QA (Quality Assurance)        | An environment specifically designed for comprehensive quality checks and tests before deployment to the production environment |
+| Pre-Production                | An environment similar to the production environment but used for final testing, approvals, and possibly for training or demonstration purposes before actual deployment |
+| UAT (User Acceptance Testing) | An environment where end-users test the software and provide feedback to ensure it meets their requirements and expectations before going into production |
+| Sandbox                       | An isolated environment used for experimenting, testing new features, or developing prototypes without affecting the production environment |
+| Refactoring                   | Restructuring an application                                   |
+| Platform change               | Migration to a new environment                                |
+| DevOps                        | DevOps is a combination of "Development" and "Operations," representing a set of ideas and practices that go beyond these two terms, whether individually or together |
+| Legacy App / System           | Application/System to be replaced                              |
+| Interface                     | Interface                                                      |
+| Live-Migration                | Moving a virtual machine (VM) while it is running             |
+| Database First                | Migrating the database system to a modern one as the first step |
+| Database Last                 | Migrating the database system to a modern one as the last step  |
+| Native App                    | An application written for a specific device platform           |
+| Web App                       | An application that runs in the browser                        |
+| Risk Analysis                 | Evaluation of potential risks and challenges during migration  |
+| Compatibility Tests           | Verification of whether the migrated software is compatible with the new environments |
+| Rollback Plan                 | Plan for restoring the old system in case of issues during migration |
+| Compliance                    | Adherence to legal regulations during migration                |
