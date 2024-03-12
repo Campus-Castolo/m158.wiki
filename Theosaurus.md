@@ -1,3 +1,5 @@
+# Terminology
+
 | Word                          | Meanings and Explanations                                      |
 | ----------------------------- | ------------------------------------------------------------     |
 | Migration                     | Transition processes in data processing systems                |
