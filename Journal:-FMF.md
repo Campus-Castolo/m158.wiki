@@ -1,5 +1,37 @@
 <details> 
-<summary><h2>Week [Insert Week Nr.]: [Subject Name or leave blank]</summary>
+<summary><h2>Week [1]: [Modul Introduction]</summary>
+### Summary
+- Modul Introduction
+- Present ourselvs
+- Make Groups
+- Make Mindmap regarding "Software"
+### Progress
+- Formed Group with RLB
+- Finished Mindmap
+![image](https://github.com/Campus-Castolo/m158/assets/119514349/69d77686-bd8d-452d-954e-05c8c2fa93a7)
+
+
+<summary><h2>Week [2]: [Subject Name or leave blank]</summary>
+### Summary
+### Goals
+### Progress (Evidence of progress):
+
+<summary><h2>Week [3]: [Subject Name or leave blank]</summary>
+### Summary
+### Goals
+### Progress (Evidence of progress):
+
+<summary><h2>Week [4]: [Subject Name or leave blank]</summary>
+### Summary
+### Goals
+### Progress (Evidence of progress):
+
+<summary><h2>Week [5]: [Subject Name or leave blank]</summary>
+### Summary
+### Goals
+### Progress (Evidence of progress):
+
+<summary><h2>Week [6]: [Subject Name or leave blank]</summary>
 ### Summary
 ### Goals
 ### Progress (Evidence of progress):
