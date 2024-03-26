@@ -2,10 +2,12 @@
 <summary><h2>Week [1]: [Modul Introduction]</summary>
 <details> 
 ### Summary
+
 - Modul Introduction
 - Present ourselvs
 - Make Groups
 - Make Mindmap regarding "Software"
+
 ### Progress
 - Formed Group with RLB
 - Finished Mindmap
