@@ -11,33 +11,52 @@
 ### Progress
 - Formed Group with RLB
 - Finished Mindmap
+
 ![image](https://github.com/Campus-Castolo/m158/assets/119514349/69d77686-bd8d-452d-954e-05c8c2fa93a7)
 </details>
 
-<summary><h2>Week [2]: [Subject Name or leave blank]</summary>
-### Summary
-### Goals
-### Progress (Evidence of progress):
+<summary><h2>Week [2]: [Modul Introduction]</summary>
+<details> 
 
-<summary><h2>Week [3]: [Subject Name or leave blank]</summary>
 ### Summary
-### Goals
-### Progress (Evidence of progress):
 
-<summary><h2>Week [4]: [Subject Name or leave blank]</summary>
-### Summary
-### Goals
-### Progress (Evidence of progress):
+### Progress
 
-<summary><h2>Week [5]: [Subject Name or leave blank]</summary>
-### Summary
-### Goals
-### Progress (Evidence of progress):
+</details>
 
-<summary><h2>Week [6]: [Subject Name or leave blank]</summary>
+<summary><h2>Week [3]: [Modul Introduction]</summary>
+<details> 
+
 ### Summary
-### Goals
-### Progress (Evidence of progress):
+
+### Progress
+
+</details>
+
+<summary><h2>Week [4]: [Modul Introduction]</summary>
+<details> 
+
+### Summary
+
+### Progress
+
+</details>
+
+<summary><h2>Week [5]: [Modul Introduction]</summary>
+<details> 
+
+### Summary
+
+### Progress
+
+</details>
+
+<summary><h2>Week [6]: [Modul Introduction]</summary>
+<details> 
+
+### Summary
+
+### Progress
 
 </details>
 
