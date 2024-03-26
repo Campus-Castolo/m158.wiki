@@ -16,12 +16,18 @@
 ![image](https://github.com/Campus-Castolo/m158/assets/119514349/69d77686-bd8d-452d-954e-05c8c2fa93a7)
 </details>
 
-<summary><h2>Week [2]: [Modul Introduction]</summary>
+<summary><h2>Week [2]: [Permissions]</summary>
 <details> 
 
 ### Summary
 
+- Rayan mit Github helfen
+- Einführung Linux berechtigungen - Präsentation
+- Einführung in Projekt und Umgebung aufschalten
+
 ### Progress
+- Linux Berechtigungen verstanden
+- Mit rayan in Projekt eingelesen, Umgebung gestartet
 
 </details>
 
